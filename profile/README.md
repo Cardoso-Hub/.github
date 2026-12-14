@@ -24,21 +24,21 @@ solutions, from medical devices to industrial sensors.
 
 C-HUB is a South African software consultancy. We do two things:
 
-| 🧑‍💻 Dedicated engineering teams | 📟 Products we build in-house |
-| --- | --- |
+| 🧑‍💻 Dedicated engineering teams                                                                                                                              | 📟 Products we build in-house                                                                                    |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | Our own engineers embedded in your team on B2B contracts, in any time zone. Fully managed by us: equipment, licences, connectivity, contracts and training. | Connected-device products for healthcare, built on the same device-to-cloud engineering we bring to client work. |
 
 ## 🩺 N-IoT: our connected clinical platform
 
 N-IoT captures patient vitals automatically from connected medical devices
-(TAIDOC and InBody) and shows them instantly on an iPad. No manual data entry,
+(TAIDOC) and shows them instantly on an iPad. No manual data entry,
 fewer transcription errors, and longitudinal health tracking and
 population-level analytics.
 
-| Product | What it does |
-| --- | --- |
-| **My Vitals** | The clinician portal. Check in patients by QR code, capture up to 12 vitals automatically, review patient history and move to the next patient in one tap. |
-| **Appointment Gateway** | The patient booking experience. Choose a clinic, practitioner and time on any device, and receive a QR code for fast check-in. |
+| Product                 | What it does                                                                                                                                               |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **My Vitals**           | The clinician portal. Check in patients by QR code, capture up to 12 vitals automatically, review patient history and move to the next patient in one tap. |
+| **Appointment Gateway** | The patient booking experience. Choose a clinic, practitioner and time on any device, and receive a QR code for fast check-in.                             |
 
 ## 🛠️ What we build with
 
@@ -74,4 +74,8 @@ and a trusted partner for organisations building connected-device products.
 
 <p align="center">
   <sub>© C-HUB Technology (Pty) Ltd · Pretoria, South Africa · <a href="https://c-hub.co.za">c-hub.co.za</a></sub>
+<<<<<<< HEAD
 </p>
+=======
+</p>https://c-hub.co.za/c_hub_logo.png
+>>>>>>> 24c15d7 (initial commit)
