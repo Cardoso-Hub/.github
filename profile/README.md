@@ -74,8 +74,4 @@ and a trusted partner for organisations building connected-device products.
 
 <p align="center">
   <sub>© C-HUB Technology (Pty) Ltd · Pretoria, South Africa · <a href="https://c-hub.co.za">c-hub.co.za</a></sub>
-<<<<<<< HEAD
 </p>
-=======
-</p>https://c-hub.co.za/c_hub_logo.png
->>>>>>> 24c15d7 (initial commit)
