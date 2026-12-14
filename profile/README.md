@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Cardoso-Hub/.github/main/profile/assets/c-hub-logo.png" alt="C-HUB" width="160" />
+  <img src="https://c-hub.co.za/c_hub_logo.png" alt="C-HUB" width="160" />
 </p>
 
 <h1 align="center">C-HUB Technology</h1>
