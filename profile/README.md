@@ -35,10 +35,10 @@ N-IoT captures patient vitals automatically from connected medical devices
 fewer transcription errors, and longitudinal health tracking and
 population-level analytics.
 
-| Product                 | What it does                                                                                                                                               |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **My Vitals**           | The clinician portal. Check in patients by QR code, capture up to 12 vitals automatically, review patient history and move to the next patient in one tap. |
-| **Appointment Gateway** | The patient booking experience. Choose a clinic, practitioner and time on any device, and receive a QR code for fast check-in.                             |
+| Product       | What it does                                                                                                                                               |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **My Vitals** | The clinician portal. Check in patients by QR code, capture up to 12 vitals automatically, review patient history and move to the next patient in one tap. |
+| **My Visit**  | The patient booking experience. Choose a clinic, practitioner and time on any device, and receive a QR code for fast check-in.                             |
 
 ## 🛠️ What we build with
 
